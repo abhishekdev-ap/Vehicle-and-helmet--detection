@@ -1,0 +1,19 @@
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# Local Credentials and Configuration
+.env
+.env.*
+
+# Large Deep Learning Weights (YOLOv8)
+*.pt
+
+# Local Infraction Logs and Images
+violations/
+violations_log.json
+report.md
+violation_*.jpg
